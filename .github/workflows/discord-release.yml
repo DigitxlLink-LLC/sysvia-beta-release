@@ -1,0 +1,32 @@
+name: Announce beta build on Discord
+on:
+  release:
+    types: [published]   # fires when a draft is published, not when it is created
+  workflow_dispatch:     # Actions, Announce beta build on Discord, Run workflow: posts a published build again
+    inputs:
+      tag:
+        description: 'Tag of a published beta build to announce (for example v2.5.0-beta.1)'
+        required: true
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      # The message is built by the same script as the public release announcement.
+      - uses: actions/checkout@v4
+        with:
+          repository: DigitxlLink-LLC/sysvia-release
+          sparse-checkout: .github/scripts
+      - name: Post to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PING_ROLE_ID: ${{ vars.DISCORD_RELEASE_PING_ROLE_ID }}   # a repo variable; no ping when it is not set
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          RELEASE_JSON: ${{ github.event_name == 'release' && toJson(github.event.release) || '' }}
+        run: |
+          if [ -n "$TAG" ]; then RELEASE_JSON=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG"); fi
+          export RELEASE_JSON
+          # Public releases are copied here too, and #releases already announces those: only beta builds are posted.
+          case "$(printf '%s' "$RELEASE_JSON" | jq -r '.tag_name')" in *-beta*) ;; *) exit 0 ;; esac
+          node .github/scripts/discord-release.cjs | curl -sS -f -H 'Content-Type: application/json' -d @- "$WEBHOOK"
