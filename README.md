@@ -10,6 +10,8 @@
 </p>
 
 <p align="center">
+<a href="#roadmap">Roadmap</a>
+&nbsp;·&nbsp;
 <a href="#join-the-beta">Join the beta</a>
 &nbsp;·&nbsp;
 <a href="#install">Install</a>
@@ -31,6 +33,19 @@ This is where upcoming versions of [Sysvia](https://getsysvia.com) land first. B
 
 > [!WARNING]
 > Beta builds are unfinished. They can be unstable, change without notice, or lose data. Sysvia syncs and overwrites files, so keep a backup of anything you cannot afford to lose, and think twice before putting a beta on the computer you depend on for important work.
+
+## Roadmap
+
+**Sysvia 3.0: your computers, from anywhere.** Sysvia already shares your keyboard, mouse, files and screens across your computers. 3.0 is about reaching them from wherever you are, on more of your devices.
+
+| Goal | What you will be able to do | Status |
+| --- | --- | --- |
+| **Access from anywhere** | Get to your Windows PC even when nobody is signed in: wake it, see the sign-in screen, log in and work. | In progress |
+| **TVs as monitors** | Stream to a TV and use it as one more monitor for your computer. | Planned |
+| **Your phone** | See and control your PC from your phone, wherever you are. | Planned |
+| **Your files on the go** | Browse, open and sync your computers' files from your phone. | Planned |
+
+None of these is in a beta build yet. There are no dates, and plans can change. Tell us what matters most to you on the [feedback page](https://getsysvia.com/feedback).
 
 ## Join the beta
 
@@ -75,15 +90,7 @@ You still sign in with your Sysvia account, and the app only keeps updating from
 
 ## What's in testing
 
-This changes with every beta, and the release notes are the source of truth. The current round is about reaching your computers when they are not on the same network, and controlling them from afar:
-
-| Area | What it is |
-| --- | --- |
-| **Connect from anywhere** | Find and reach your other computers across different networks, with no router changes. |
-| **Relay** | Computers that cannot reach each other directly can go through a relay you run yourself. It cannot read what it carries. |
-| **Remote terminal** | Use the command line of another of your computers from this one. |
-| **Remote screen** | See and use another computer's screen from this one, including several screens at once. |
-| **Sync and desk fixes** | Renames and moves that arrive at once, **Override the others** from a send-only folder, computers that were saved twice merging into one, and game mode fixes. |
+No 3.0 beta is out yet. When one is, it will appear under [Releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases), and its notes will say what changed and what we most want tested.
 
 ## Report a problem
 
@@ -103,7 +110,7 @@ When you leave:
 
 - Sysvia stops looking here and goes back to the public releases.
 - Your Beta tester badge is removed.
-- You stay on the version you have. Nothing is downgraded, and you move to the next public release as soon as it is newer than what you are running. If you want to go back to a public version sooner, install it from the [public releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Your computers stay paired and your folders stay as they are.
+- If this computer is running a beta build, leaving in the app switches it back to the latest public release in one step: Sysvia downloads it and restarts. If you left on the website instead, open **Settings**, then **Updates**, then **Beta program** in the app and choose **Switch to the stable release**. You can also install a public version yourself from the [public releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Your computers stay paired and your folders stay as they are.
 - You can rejoin whenever you like. We keep the date you first joined.
 
 ## Current limits
