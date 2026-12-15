@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="850" viewBox="0 0 1520 850" role="img" aria-labelledby="title desc"><title id="title">Windows lock screen access</title><desc id="desc">Lock screen access is off by default. Enable it on the Windows PC and choose a computer under Remote. To sign in from that computer, allow it to control the PC.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#203e35;font-weight:400}.title{font-weight:550;letter-spacing:-1.8px}.muted{fill:#65736a}.label{letter-spacing:2px;font-weight:600}.strong{font-weight:600}.motion{transform-box:view-box}@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}.step{animation:step 4s ease-in-out infinite}@keyframes step{0%,15%{transform:translateY(0)}50%,70%{transform:translateY(202px)}100%{transform:translateY(0)}}</style><rect x="0" y="0" width="1520" height="850" rx="0" fill="#f5f4ee" /><text x="64" y="64" font-size="21" class="label" >WINDOWS</text><text x="64" y="142" font-size="56" class="title">Reach your PC at the lock screen</text><text x="64" y="190" font-size="27" class="muted" >Use an approved computer to view the lock screen and sign in.</text>
+    <rect x="64" y="244" width="634" height="358" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <text x="96" y="293" font-size="21" class="label" >WINDOWS PC</text>
+    <rect x="98" y="322" width="557" height="232" rx="14" fill="#203e35" />
+    <g transform="translate(376 410)" stroke="#e8ecdf" fill="none" stroke-width="6" stroke-linecap="round">
+      <rect x="-36" y="-5" width="72" height="58" rx="10"/>
+      <path d="M-22-6v-15a22 22 0 0 1 44 0v15M0 18v13"/>
+    </g>
+    <text x="376" y="514" font-size="26" text-anchor="middle" style="fill:#fffef9">Windows lock screen</text>
+    <rect x="750" y="244" width="706" height="156" rx="16" fill="#e8ecdf" />
+    <text x="784" y="288" font-size="21" class="label" >ON THE PC</text>
+    <text x="784" y="335" font-size="31" class="strong">Turn on Lock screen access</text>
+    <text x="784" y="371" font-size="24" class="muted" >Settings &gt; General</text>
+    <rect x="750" y="446" width="706" height="156" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+    <text x="784" y="490" font-size="21" class="label" >FOR THE CONNECTING COMPUTER</text>
+    <text x="784" y="537" font-size="31" class="strong">Allow access for that computer</text>
+    <text x="784" y="573" font-size="24" class="muted" >Remote &gt; Advanced</text>
+    <g transform="translate(722 322)"><circle class="motion step" r="7" fill="#37634e"/></g>
+    <rect x="64" y="652" width="1392" height="75" rx="10" fill="#e8ecdf" />
+    <text x="96" y="699" font-size="27" class="strong">Sign-in requires permission to control the PC.</text>
+    <path d="M64 788L1456 788" stroke="#d7dcd1" stroke-width="2" fill="none" /><text x="64" y="826" font-size="20" class="muted" >Experimental feature for Windows. Lock screen illustration.</text><text x="1456" y="826" font-size="21" class="label" text-anchor="end">SYSVIA / 3.0.0 BETA 1</text></svg>

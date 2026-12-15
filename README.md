@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/latest"><img alt="Latest beta" src="https://img.shields.io/github/v/release/DigitxlLink-LLC/sysvia-beta-release?display_name=tag&style=flat-square&color=8f9cff&label=beta"></a>
+<a href="https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/DigitxlLink-LLC/sysvia-beta-release?display_name=tag&style=flat-square&color=8f9cff&label=published"></a>
 <img alt="Pre-release software" src="https://img.shields.io/badge/status-pre--release-8f9cff?style=flat-square">
 <img alt="Platforms: Windows and macOS" src="https://img.shields.io/badge/platforms-Windows%20%C2%B7%20macOS-1f2937?style=flat-square">
 <img alt="For licensed members" src="https://img.shields.io/badge/for-licensed%20members-1f2937?style=flat-square">
@@ -17,7 +17,7 @@
 &nbsp;&middot;&nbsp;
 <a href="#install"><b>Download</b></a>
 &nbsp;&middot;&nbsp;
-<a href="#new-in-244">What's new</a>
+<a href="#sysvia-300-beta-1">3.0 Beta 1</a>
 &nbsp;&middot;&nbsp;
 <a href="#see-it-in-action">See it in action</a>
 &nbsp;&middot;&nbsp;
@@ -35,6 +35,47 @@ This is where upcoming versions of [Sysvia](https://getsysvia.com) land first. B
 > [!WARNING]
 > Beta builds are unfinished. They can be unstable, change without notice, or lose data. Sysvia syncs and overwrites files, so keep a backup of anything you cannot afford to lose, and think twice before putting a beta on the computer you depend on for important work.
 
+## Install
+
+You only need the files below for a computer that does not have Sysvia yet, or if you would rather install a beta by hand. Otherwise, join the beta in the app and let it update itself.
+
+**Published downloads for 2.4.4**
+
+| Computer | Installer |
+| --- | --- |
+| Windows x64 | [Sysvia-2.4.4-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-2.4.4-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-2.4.4-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-x64.dmg) |
+
+Linux installers are listed in the [public release README](https://github.com/DigitxlLink-LLC/sysvia-release#install).
+
+You still sign in with your Sysvia account, and the app only keeps updating from this repository while you are a beta tester. Installing a beta by hand without joining means the next update comes from the public releases.
+
+**Windows.** Run the installer. It installs per machine, asks for a directory (default `C:\Program Files\Sysvia`), and adds Start menu and desktop shortcuts. It also adds Windows Firewall allow rules for Sysvia's two background services. Uninstalling removes the rules and leaves your folders and settings alone.
+
+**macOS.** Open the `.dmg` and drag Sysvia into Applications. The app is signed and notarized by Apple. On first launch macOS asks for Local Network access, and keyboard and mouse sharing needs the permissions listed under [macOS permissions](#macos-permissions). Not sure which Mac you have? Apple menu, then About This Mac: "Chip" says Apple M1 or similar, "Processor" says Intel.
+
+Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvia on each computer.
+
+## Sysvia 3.0.0 Beta 1
+
+> [!NOTE]
+> **3.0.0-beta.1 is in preparation.** The published downloads above currently install 2.4.4.
+
+<p align="center">
+<img src="media/release-3.0.0-beta.1-banner.jpg" alt="Sysvia 3.0.0 Beta 1. Windows lock screen access." width="100%">
+</p>
+
+The first 3.0 beta introduces **experimental Windows lock screen access**. View the lock screen from a computer you approve and sign in remotely if you've also allowed that computer to control the PC.
+
+<img src="media/release-3.0.0-beta.1-windows-lock-screen.svg" alt="Enable lock screen access on the Windows PC and choose the connecting computer in Remote settings." width="100%">
+
+On a Mac, **Control-click** sends a right-click in the remote screen viewer. **Command** acts as **Control** when the remote computer runs Windows or Linux.
+
+<img src="media/release-3.0.0-beta.1-mac-remote-input.svg" alt="Control-click sends a right-click. Command acts as Control on a remote Windows or Linux computer." width="100%">
+
+The beta builds are for Windows x64 and macOS on Apple silicon and Intel. Use the same beta on the computers you test together. [Beta releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases)
+
 ## Roadmap
 
 **Sysvia 3.0: your computers, from anywhere.** Sysvia already shares your keyboard, mouse, files and screens across your computers. 3.0 is about reaching them from wherever you are, on more of your devices.
@@ -46,7 +87,7 @@ This is where upcoming versions of [Sysvia](https://getsysvia.com) land first. B
 | **Your phone** | See and control your PC from your phone, wherever you are. | Planned |
 | **Your files on the go** | Browse, open and sync your computers' files from your phone. | Planned |
 
-None of these is in a beta build yet. There are no dates, and plans can change. Tell us what matters most to you on the [feedback page](https://getsysvia.com/feedback).
+Windows lock screen access is the first part of this roadmap in testing. The remaining items are planned. Tell us what matters most to you on the [feedback page](https://getsysvia.com/feedback).
 
 ## Join the beta
 
@@ -62,26 +103,6 @@ The app now looks for new builds in this repository instead of the public one, s
 
 **Perks.** Testers also get priority access to discounts and offers on future releases. Perks are a thank-you and can change, so see the [terms](https://getsysvia.com/beta-terms) for what is promised.
 
-## Install
-
-You only need the files below for a computer that does not have Sysvia yet, or if you would rather install a beta by hand. Otherwise, join the beta in the app and let it update itself.
-
-Download the installer for your computer from the [latest beta](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/latest). Installer names carry the beta number, for example `Sysvia-3.0.0-beta.1`. There is no Linux beta yet; Linux downloads are with the [public releases](https://github.com/DigitxlLink-LLC/sysvia-release#install).
-
-| Computer | File |
-| --- | --- |
-| Windows (x64) | `Sysvia-<version>-win-x64.exe` |
-| Mac with Apple silicon (M1 and later) | `Sysvia-<version>-mac-arm64.dmg` |
-| Mac with an Intel processor | `Sysvia-<version>-mac-x64.dmg` |
-
-You still sign in with your Sysvia account, and the app only keeps updating from this repository while you are a beta tester. Installing a beta by hand without joining means the next update comes from the public releases.
-
-**Windows.** Run the installer. It installs per machine, asks for a directory (default `C:\Program Files\Sysvia`), and adds Start menu and desktop shortcuts. It also adds Windows Firewall allow rules for Sysvia's two background services. Uninstalling removes the rules and leaves your folders and settings alone.
-
-**macOS.** Open the `.dmg` and drag Sysvia into Applications. The app is signed and notarized by Apple. On first launch macOS asks for Local Network access, and keyboard and mouse sharing needs the permissions listed under [macOS permissions](#macos-permissions). Not sure which Mac you have? Apple menu, then About This Mac: "Chip" says Apple M1 or similar, "Processor" says Intel.
-
-Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvia on each computer.
-
 ## What to expect
 
 - **Updates.** The app checks this repository a few seconds after launch, every ten minutes while it is running, and when you come back to its window or wake the computer. A new beta shows up as an update like any other.
@@ -91,15 +112,12 @@ Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvi
 - **Computers on different versions.** Keep every computer on the same beta where you can. A beta can change how computers talk to each other, so a computer on an older version may not sync with one on a newer beta.
 - **No promises.** A beta feature may change, be pulled, or never ship.
 
-## What's in testing
-
-No 3.0 beta is out yet. When one is, it will appear under [Releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases), and its notes will say what changed and what we most want tested.
-
 ## Report a problem
 
 You are here to find bugs, so tell us when you hit one.
 
 - **In the app.** Open **Advanced**, then **Maintenance**, and export a support bundle. It collects logs and a redacted configuration, and it is the most useful thing you can send. Email it to [support@getsysvia.com](mailto:support@getsysvia.com).
+- **On Discord.** Share beta feedback and discuss what you tested. [Join the Sysvia Discord](https://discord.gg/CjT8cNeh5h)
 - **On the website.** Use the [feedback page](https://getsysvia.com/feedback) for ideas and anything that is not a bug.
 - **What to include.** The beta number (**Settings**, then **Updates**), your operating system, what you did, what you expected, and what happened instead. If two computers were involved, say which was which.
 
