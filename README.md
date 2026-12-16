@@ -39,13 +39,13 @@ This is where upcoming versions of [Sysvia](https://getsysvia.com) land first. B
 
 You only need the files below for a computer that does not have Sysvia yet, or if you would rather install a beta by hand. Otherwise, join the beta in the app and let it update itself.
 
-**Published downloads for 2.4.4**
+**Latest beta: 3.0.0-beta.1**
 
 | Computer | Installer |
 | --- | --- |
-| Windows x64 | [Sysvia-2.4.4-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-win-x64.exe) |
-| Mac with Apple silicon | [Sysvia-2.4.4-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-arm64.dmg) |
-| Mac with an Intel processor | [Sysvia-2.4.4-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v2.4.4/Sysvia-2.4.4-mac-x64.dmg) |
+| Windows x64 | [Sysvia-3.0.0-beta.1-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-3.0.0-beta.1-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-3.0.0-beta.1-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-mac-x64.dmg) |
 
 Linux installers are listed in the [public release README](https://github.com/DigitxlLink-LLC/sysvia-release#install).
 
@@ -60,7 +60,7 @@ Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvi
 ## Sysvia 3.0.0 Beta 1
 
 > [!NOTE]
-> **3.0.0-beta.1 is in preparation.** The published downloads above currently install 2.4.4.
+> **3.0.0-beta.1 is available now.** Lock screen access is experimental, so try it on a test PC.
 
 <p align="center">
 <img src="media/release-3.0.0-beta.1-banner.jpg" alt="Sysvia 3.0.0 Beta 1. Windows lock screen access." width="100%">
@@ -74,7 +74,7 @@ On a Mac, **Control-click** sends a right-click in the remote screen viewer. **C
 
 <img src="media/release-3.0.0-beta.1-mac-remote-input.svg" alt="Control-click sends a right-click. Command acts as Control on a remote Windows or Linux computer." width="100%">
 
-The beta builds are for Windows x64 and macOS on Apple silicon and Intel. Use the same beta on the computers you test together. [Beta releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases)
+The beta builds are for Windows x64 and macOS on Apple silicon and Intel. Use the same beta on the computers you test together. [3.0.0-beta.1 release notes](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/tag/v3.0.0-beta.1) &middot; [All beta releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases)
 
 ## Roadmap
 
