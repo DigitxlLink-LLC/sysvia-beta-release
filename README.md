@@ -134,28 +134,26 @@ When you leave:
 - If this computer is running a beta build, leaving in the app switches it back to the latest public release in one step: Sysvia downloads it and restarts. If you left on the website instead, open **Settings**, then **Updates**, then **Beta program** in the app and choose **Switch to the stable release**. You can also install a public version yourself from the [public releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases/latest). Your computers stay paired and your folders stay as they are.
 - You can rejoin whenever you like. We keep the date you first joined.
 
-## New in 2.4.4
+## New in 2.4.5
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/DigitxlLink-LLC/sysvia-release/main/media/release-2.4.4-banner.jpg" alt="Sysvia 2.4.4. Your computers, your account." width="100%">
+<img src="https://raw.githubusercontent.com/DigitxlLink-LLC/sysvia-release/main/media/release-2.4.5-banner.jpg" alt="Sysvia 2.4.5. Mac shortcuts for remote control." width="100%">
 </p>
 
-**Connect computers on the same account.** File sync, clipboard, keyboard and mouse sharing, and remote screens require both computers to be signed in to the same Sysvia account. Each account keeps its own computers and screen layout. Reinstalling on the same computer counts as one device toward your license limit.
+**Better keyboard and mouse controls when you view another computer from a Mac.**
 
-<img src="https://raw.githubusercontent.com/DigitxlLink-LLC/sysvia-release/main/media/release-2.4.4-account-computers.svg" alt="Two computers on the same account connect. A computer on another account stays paused." width="100%">
+- **Control-click** sends a right-click while you view another computer's screen.
+- **Command shortcuts work on a remote Windows or Linux computer.** Use **Command+C** to copy and **Command+V** to paste. Pressing Command by itself still opens the Start menu on Windows.
+
+<img src="https://raw.githubusercontent.com/DigitxlLink-LLC/sysvia-release/main/media/release-2.4.5-mac-remote-input.svg" alt="Control-click sends a right-click. Command acts as Control on remote Windows or Linux computers that support the new mapping." width="100%">
+
+Command shortcuts need 2.4.5 on both computers. If the remote session uses the browser video fallback, use **Control** for Windows and Linux shortcuts.
 
 **Try Sysvia free on Windows.** Sign up with your email to try all core features on two computers for seven days. No payment card is required. The trial starts when you sign in on your second computer or when the two computers first connect, whichever comes first. Trial connections are direct. Relay access is included with a license.
 
 <img src="https://raw.githubusercontent.com/DigitxlLink-LLC/sysvia-release/main/media/release-2.4.4-windows-trial.svg" alt="The Sysvia trial countdown shows the time remaining in days or hours." width="100%">
 
-**Other improvements**
-
-- Minimizing keeps Sysvia on the taskbar. Closing the window sends it to the tray.
-- On Windows, reopened windows respond correctly after minimizing, and keyboard and mouse sharing settings save when you make several changes together.
-- Email sign-in and sign-up open a verification window when needed.
-- The **Back** button returns to the previous screen if you close checkout.
-
-[2.4.4 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.4) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
+[2.4.5 release notes](https://github.com/DigitxlLink-LLC/sysvia-release/releases/tag/v2.4.5) &middot; [All releases](https://github.com/DigitxlLink-LLC/sysvia-release/releases)
 
 ## See it in action
 
@@ -273,7 +271,7 @@ Keyboard and mouse sharing across screen edges still needs the same local networ
 
 Connections between your computers are encrypted. Your files stay on your computers rather than in a cloud drive.
 
-- **Your account sets which computers connect.** In 2.4.4, both computers must be signed in to the same account. A computer on another account cannot connect, even if it was paired before.
+- **Your account sets which computers connect.** Since 2.4.4, both computers must be signed in to the same account. A computer on another account cannot connect, even if it was paired before.
 - **You allow screen access.** Choose which computers may view or control a screen. A sharing bar shows when someone is looking or listening.
 - **Sound needs its own permission.** Listening starts only after the sharing computer allows it, and the viewer can turn it off with the Sound button.
 - **You can take input back.** Press **Ctrl+Alt+Esc** (Mac: **Control+Option+Esc**) to return the keyboard and mouse to this computer.
@@ -429,7 +427,7 @@ Everything except `Ctrl+Alt+Esc` can be changed under **Settings, Shortcuts**.
 - Betas carry no support commitment and no warranty.
 - For a folder that already exists, ignore patterns and versioning are not editable yet.
 - Folder sync needs both computers connected, either directly or through Sysvia's relay. Relay usage is subject to your account's allowance.
-- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
+- The clipboard carries text and images (up to 10 MB each). Files and folders can be pasted between Windows and Mac, and between Windows computers, on the same network, signed in to the same account with both computers on 2.4.4 or later. Keep the source computer connected until the paste finishes. A Mac accepts up to 16 GB at a time. Linux file copy and paste and dragging files between computers are not supported yet; use folder sync instead.
 - Keyboard and mouse do not cross subnets, a VPN or the internet.
 - Remote screen and extended monitors need the computers to connect on one network or with [Connect from anywhere](#connect-from-anywhere) on both. The connection and any relay allowance affect the available quality and speed.
 - A Windows PC can lend its monitors only after the virtual display driver is installed (Windows 11, 64-bit).
