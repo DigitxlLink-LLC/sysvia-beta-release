@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="680" viewBox="0 0 1520 680" role="img" aria-labelledby="title desc"><title id="title">Copy text between your computers</title><desc id="desc">Text only, up to 1 MB. Requires control permission and clipboard sharing on both computers.</desc><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;fill:#203e35;font-weight:400}.title{font-weight:550;letter-spacing:-1.8px}.muted{fill:#65736a}.label{letter-spacing:2px;font-weight:600}.strong{font-weight:600}.motion{transform-box:view-box}@media(prefers-reduced-motion:reduce){.motion{animation:none!important}}.outbound{animation:outbound 4s ease-in-out infinite}.inbound{animation:inbound 4s ease-in-out infinite}@keyframes outbound{0%,12%{transform:translateX(0);opacity:0}20%,65%{opacity:1}85%,100%{transform:translateX(238px);opacity:0}}@keyframes inbound{0%,12%{transform:translateX(0);opacity:0}20%,65%{opacity:1}85%,100%{transform:translateX(-238px);opacity:0}}</style><rect width="1520" height="680" fill="#f5f4ee"/>
+<text x="64" y="64" font-size="21" class="label">REMOTE CLIPBOARD</text>
+<text x="64" y="142" font-size="56" class="title">Copy here. Paste there.</text>
+<text x="64" y="190" font-size="27" class="muted">Text travels both ways through the remote screen connection.</text>
+<rect x="64" y="250" width="530" height="272" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+<rect x="926" y="250" width="530" height="272" rx="16" fill="#fffef9" stroke="#d7dcd1"/>
+<text x="100" y="302" font-size="22" class="label">THIS COMPUTER</text>
+<text x="962" y="302" font-size="22" class="label">YOUR OTHER COMPUTER</text>
+<rect x="100" y="338" width="458" height="72" rx="8" fill="#e8ecdf"/>
+<rect x="962" y="338" width="458" height="72" rx="8" fill="#e8ecdf"/>
+<text x="124" y="384" font-size="27">Meeting notes</text>
+<text x="986" y="384" font-size="27">Meeting notes</text>
+<text x="100" y="470" font-size="25" class="muted">Keep the remote screen in front.</text>
+<text x="962" y="470" font-size="25" class="muted">Allow control and clipboard sharing.</text>
+<path d="M630 362H888m-14-10 14 10-14 10M888 412H630m14-10-14 10 14 10" fill="none" stroke="#8eaa90" stroke-width="3"/>
+<circle class="motion outbound" cx="640" cy="362" r="6" fill="#203e35"/>
+<circle class="motion inbound" cx="878" cy="412" r="6" fill="#203e35"/>
+<path d="M64 612H1456" stroke="#d7dcd1" stroke-width="2"/><text x="64" y="653" font-size="21" class="muted">Text only, up to 1 MB.</text><text x="1456" y="653" font-size="21" class="label" text-anchor="end">SYSVIA / 3.0.0 BETA 2</text></svg>
