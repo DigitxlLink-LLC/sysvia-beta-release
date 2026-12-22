@@ -17,7 +17,7 @@
 &nbsp;&middot;&nbsp;
 <a href="#install"><b>Download</b></a>
 &nbsp;&middot;&nbsp;
-<a href="#sysvia-300-beta-1">3.0 Beta 1</a>
+<a href="#sysvia-300-beta-2">3.0 Beta 2</a>
 &nbsp;&middot;&nbsp;
 <a href="#see-it-in-action">See it in action</a>
 &nbsp;&middot;&nbsp;
@@ -39,13 +39,13 @@ This is where upcoming versions of [Sysvia](https://getsysvia.com) land first. B
 
 You only need the files below for a computer that does not have Sysvia yet, or if you would rather install a beta by hand. Otherwise, join the beta in the app and let it update itself.
 
-**Latest beta: 3.0.0-beta.1**
+**Latest beta: 3.0.0-beta.2**
 
 | Computer | Installer |
 | --- | --- |
-| Windows x64 | [Sysvia-3.0.0-beta.1-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-win-x64.exe) |
-| Mac with Apple silicon | [Sysvia-3.0.0-beta.1-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-mac-arm64.dmg) |
-| Mac with an Intel processor | [Sysvia-3.0.0-beta.1-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.1/Sysvia-3.0.0-beta.1-mac-x64.dmg) |
+| Windows x64 | [Sysvia-3.0.0-beta.2-win-x64.exe](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.2/Sysvia-3.0.0-beta.2-win-x64.exe) |
+| Mac with Apple silicon | [Sysvia-3.0.0-beta.2-mac-arm64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.2/Sysvia-3.0.0-beta.2-mac-arm64.dmg) |
+| Mac with an Intel processor | [Sysvia-3.0.0-beta.2-mac-x64.dmg](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/download/v3.0.0-beta.2/Sysvia-3.0.0-beta.2-mac-x64.dmg) |
 
 Linux installers are listed in the [public release README](https://github.com/DigitxlLink-LLC/sysvia-release#install).
 
@@ -57,10 +57,33 @@ You still sign in with your Sysvia account, and the app only keeps updating from
 
 Create an account at [getsysvia.com](https://getsysvia.com) and sign in to Sysvia on each computer.
 
+## Sysvia 3.0.0 Beta 2
+
+> [!NOTE]
+> **3.0.0-beta.2 is available now.** It includes everything in beta 1. Lock screen access is still experimental, so try it on a test PC.
+
+<p align="center">
+<img src="media/release-3.0.0-beta.2-banner.jpg" alt="Sysvia 3.0.0 Beta 2. Copy and paste through a remote screen, and relay data." width="100%">
+</p>
+
+**Copy and paste through a remote screen.** Copy text on the computer you are looking at and paste it on yours, or the other way round, wherever the two computers are. It works when you can control the screen, with **Clipboard sharing** on (under **Input sharing**) on both computers. Text only, up to 1 MB.
+
+<img src="media/release-3.0.0-beta.2-remote-clipboard.svg" alt="Text copied on one computer is pasted on the other through the remote screen." width="100%">
+
+**See how much relay data you have left.** For accounts with relay data, which carries connections between computers that cannot reach each other directly, **Settings** shows what is left, the top bar shows it once three quarters is used, and you are notified at half, at three quarters, at 90% and when it is used up. Direct connections, such as on your own network, use none of it.
+
+<img src="media/release-3.0.0-beta.2-relay-data.svg" alt="Settings shows how much relay data is left, with warnings as it runs out." width="100%">
+
+**A remote screen that stops or drops.** If a screen you are watching loses its connection, Sysvia connects again by itself, up to three times. It does not reconnect after you press **Disconnect** or after the other computer stops sharing. Two ways the picture could stop updating while clicks and typing still got through are fixed.
+
+**Also from 2.4.6.** A first start in one set of steps with the language chosen on the sign-in screen, Traditional Chinese (繁體中文), clearer sign-up and password reset, and monitors left behind by the Windows virtual display driver are taken off your desktop.
+
+Put every computer on this beta, then quit Sysvia fully on each and open it again. [3.0.0-beta.2 release notes](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases/tag/v3.0.0-beta.2) &middot; [All beta releases](https://github.com/DigitxlLink-LLC/sysvia-beta-release/releases)
+
 ## Sysvia 3.0.0 Beta 1
 
 > [!NOTE]
-> **3.0.0-beta.1 is available now.** Lock screen access is experimental, so try it on a test PC.
+> **Lock screen access arrived in 3.0.0-beta.1 and is still experimental,** so try it on a test PC.
 
 <p align="center">
 <img src="media/release-3.0.0-beta.1-banner.jpg" alt="Sysvia 3.0.0 Beta 1. Windows lock screen access." width="100%">
